@@ -1,5 +1,5 @@
 {
-  "scrape_time": "2026-12-03T09:52:45.000499+00:00",
+  "scrape_time": "2026-12-04T16:40:34.454079+00:00",
   "council": "DCC",
   "pitches": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "name": "BELCAMP/PRIORSWOOD",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -58,20 +58,20 @@
     },
     {
       "name": "BRICKFIELDS",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
       "name": "BUNTING ROAD",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
       "name": "BUSHY PARK",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -100,8 +100,8 @@
     },
     {
       "name": "COULTRY PARK",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -118,8 +118,8 @@
     },
     {
       "name": "DARTRY",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -172,8 +172,8 @@
     },
     {
       "name": "FR. COLLINS PARK",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -190,8 +190,8 @@
     },
     {
       "name": "IRISHTOWN",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -202,7 +202,7 @@
     },
     {
       "name": "JOHNSTOWN",
-      "status": "Pitches 3,4 ON",
+      "status": "ON",
       "playable": true,
       "Council": "DCC"
     },
@@ -214,13 +214,13 @@
     },
     {
       "name": "KILMORE DRIVE",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
       "name": "LE FANU",
-      "status": "Pitches 1,2,3,4,7 ON",
+      "status": "ON",
       "playable": true,
       "Council": "DCC"
     },
@@ -250,7 +250,7 @@
     },
     {
       "name": "MARTIN SAVAGE",
-      "status": "Soccer ON",
+      "status": "SOCCER PITCHES ON",
       "playable": true,
       "Council": "DCC"
     },
@@ -280,8 +280,8 @@
     },
     {
       "name": "OSCAR TRAYNOR",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -292,8 +292,8 @@
     },
     {
       "name": "POPPINTREE",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -304,8 +304,8 @@
     },
     {
       "name": "RINGSEND PARK",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -322,8 +322,8 @@
     },
     {
       "name": "SEAN MOORE PARK",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -334,8 +334,8 @@
     },
     {
       "name": "ST. ANNE'S",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -364,8 +364,8 @@
     },
     {
       "name": "WALKINSTOWN",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {

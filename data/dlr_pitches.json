@@ -1,5 +1,5 @@
 {
-  "scrape_time": "2026-12-03T09:52:49.305031+00:00",
+  "scrape_time": "2026-12-04T16:40:36.604301+00:00",
   "council": "DLR",
   "pitches": [
     {
@@ -28,8 +28,8 @@
     },
     {
       "name": "Soldiers & Sailors Pitches",
-      "status": "not playable",
-      "playable": false,
+      "status": "playable",
+      "playable": true,
       "Council": "DLR"
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "name": "Holly Park Pitches",
-      "status": "playable",
-      "playable": true,
+      "status": "not playable",
+      "playable": false,
       "Council": "DLR"
     },
     {
