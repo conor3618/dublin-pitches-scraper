@@ -1,5 +1,5 @@
 {
-  "scrape_time": "2026-12-11T01:11:08.529107+00:00",
+  "scrape_time": "2026-12-12T01:12:57.763624+00:00",
   "council": "DLR",
   "pitches": [
     {
@@ -28,14 +28,14 @@
     },
     {
       "name": "Soldiers & Sailors Pitches",
-      "status": "playable",
-      "playable": true,
+      "status": "not playable",
+      "playable": false,
       "Council": "DLR"
     },
     {
       "name": "Rockfield Park Pitches",
-      "status": "playable",
-      "playable": true,
+      "status": "not playable",
+      "playable": false,
       "Council": "DLR"
     },
     {
@@ -46,8 +46,8 @@
     },
     {
       "name": "Loughlinstown Wood Pitches",
-      "status": "playable",
-      "playable": true,
+      "status": "not playable",
+      "playable": false,
       "Council": "DLR"
     },
     {

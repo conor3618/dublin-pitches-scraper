@@ -1,5 +1,5 @@
 {
-  "scrape_time": "2026-12-11T01:11:05.389674+00:00",
+  "scrape_time": "2026-12-12T01:12:55.380508+00:00",
   "council": "DCC",
   "pitches": [
     {
@@ -16,8 +16,8 @@
     },
     {
       "name": "ARDMORE DRIVE",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -46,8 +46,8 @@
     },
     {
       "name": "BENMADIGAN ROAD",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -58,8 +58,8 @@
     },
     {
       "name": "BRICKFIELDS",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -70,14 +70,14 @@
     },
     {
       "name": "BUSHY PARK",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "CALIFORNIA HILLS",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -88,20 +88,20 @@
     },
     {
       "name": "CLONTURK PARK",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
       "name": "COOLGREENA CLOSE",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
       "name": "COULTRY PARK",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -118,44 +118,44 @@
     },
     {
       "name": "DARTRY",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "DOLPHIN ROAD",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "DONAGHMEDE PARK",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "DONNYCARNEY",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "DUNDANIEL OPEN SPACE",
-      "status": "OFF",
-      "playable": false,
-      "Council": "DCC"
-    },
-    {
-      "name": "EDENMORE CRESCENT",
       "status": "ON",
       "playable": true,
       "Council": "DCC"
     },
     {
-      "name": "ELLENFIELD",
+      "name": "EDENMORE CRESCENT",
       "status": "OFF",
       "playable": false,
+      "Council": "DCC"
+    },
+    {
+      "name": "ELLENFIELD",
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
@@ -202,8 +202,8 @@
     },
     {
       "name": "JOHNSTOWN",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -226,14 +226,14 @@
     },
     {
       "name": "LEIN ROAD OPEN SPACE",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "MC AULEY",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -262,14 +262,14 @@
     },
     {
       "name": "MILLBROOK/STREAMVILLE",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "MOUNT OLIVE",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -292,14 +292,14 @@
     },
     {
       "name": "POPPINTREE",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
       "name": "POPPINTREE NORTH IKEA",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -310,14 +310,14 @@
     },
     {
       "name": "ROCKFIELD PARK",
-      "status": "OFF",
-      "playable": false,
+      "status": "ON",
+      "playable": true,
       "Council": "DCC"
     },
     {
       "name": "ROSEGLEN AVE.",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -328,8 +328,8 @@
     },
     {
       "name": "SPRINGDALE ROAD",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -340,8 +340,8 @@
     },
     {
       "name": "STANNAWAY",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     },
     {
@@ -370,14 +370,14 @@
     },
     {
       "name": "WILLIE PEARSE",
-      "status": "ON",
+      "status": "GAA ON",
       "playable": true,
       "Council": "DCC"
     },
     {
       "name": "WOODBINE ROAD",
-      "status": "ON",
-      "playable": true,
+      "status": "OFF",
+      "playable": false,
       "Council": "DCC"
     }
   ]
